@@ -1,0 +1,240 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-12T18:58:21+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-12T18:58:21+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000050 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000050 --output ./derivatives bash './code/run.sh' '.' '000050' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000050/draft/dandiset.yaml?versionId=Mbi3Y3qYY0ve.D5LsPpQTtK_Pbz7hilr'"...
+2026-12-12T18:58:21+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000050 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-673580710/sub-673580710_ses-693508136_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-673580710/sub-673580710_ses-694681096_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-675861517/sub-675861517_ses-698363196_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-699502603/sub-699502603_ses-723736689_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-661968859/sub-661968859_ses-684856233_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-710318403/sub-710318403_ses-729486130_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-710318403/sub-710318403_ses-728913582_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-699590236/sub-699590236_ses-722975630_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-710318403/sub-710318403_ses-730569133_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-745634050/sub-745634050_ses-765930355_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-745634050/sub-745634050_ses-766651427_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-746910369/sub-746910369_ses-773079681_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-746910369/sub-746910369_ses-773939791_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-673580710/sub-673580710_ses-697449744_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753847689/sub-753847689_ses-781285354_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753847689/sub-753847689_ses-784120603_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753847689/sub-753847689_ses-783216732_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753847689/sub-753847689_ses-780001940_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-746926904/sub-746926904_ses-765556204_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753852001/sub-753852001_ses-775627034_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-753852001/sub-753852001_ses-776914650_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-754469470/sub-754469470_ses-774337597_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-754469470/sub-754469470_ses-785467612_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759496697/sub-759496697_ses-790916097_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759496697/sub-759496697_ses-793051644_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759679908/sub-759679908_ses-794982853_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759496697/sub-759496697_ses-790005301_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759496697/sub-759496697_ses-790391521_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759679908/sub-759679908_ses-795894618_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-754469470/sub-754469470_ses-786137541_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-759496697/sub-759496697_ses-789095523_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-789112476_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-790020860_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-790920747_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-794278695_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-765991985/sub-765991985_ses-794562341_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-794944810_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-791248771_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-791733321_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-792449512_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-792879437_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-794035587_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-794688639_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-796420836_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-795399267_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-791324158_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-799627315_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-798747988_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-790353900_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-763958536/sub-763958536_ses-792632685_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-772622312/sub-772622312_ses-800164268_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-802401658_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-769367548/sub-769367548_ses-800143207_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-772622312/sub-772622312_ses-803007090_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-772622312/sub-772622312_ses-806758614_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000050/sub-772622312/sub-772622312_ses-804893755_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 56)
+Registered 56 of 56 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000050 (--missing-file-content=stream, -J 8) ===
+2026-12-12 18:58:28,036 [    INFO] Validating 56 files
+2026-12-12 18:58:37,438 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:38,231 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:38,700 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:38,721 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:58:39,046 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:39,288 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:39,374 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:39,750 [    INFO] [1/56] sub-675861517/sub-675861517_ses-698363196_behavior+ophys.nwb: 5 issues
+2026-12-12 18:58:39,747 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:40,374 [    INFO] [2/56] sub-753852001/sub-753852001_ses-775627034_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:41,077 [    INFO] [3/56] sub-753852001/sub-753852001_ses-776914650_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:41,116 [    INFO] [4/56] sub-759496697/sub-759496697_ses-790005301_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:41,565 [    INFO] [5/56] sub-759496697/sub-759496697_ses-790391521_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:41,579 [    INFO] [6/56] sub-759496697/sub-759496697_ses-789095523_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:41,716 [    INFO] [7/56] sub-759496697/sub-759496697_ses-793051644_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:42,068 [    INFO] [8/56] sub-759496697/sub-759496697_ses-790916097_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:45,329 [    INFO] [9/56] sub-769367548/sub-769367548_ses-800143207_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:46,112 [    INFO] [10/56] sub-769367548/sub-769367548_ses-799627315_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:46,366 [    INFO] [11/56] sub-769367548/sub-769367548_ses-792879437_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:46,478 [    INFO] [12/56] sub-769367548/sub-769367548_ses-791733321_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:46,741 [    INFO] [13/56] sub-769367548/sub-769367548_ses-795399267_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:47,176 [    INFO] [14/56] sub-769367548/sub-769367548_ses-802401658_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:47,413 [    INFO] [15/56] sub-769367548/sub-769367548_ses-798747988_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:47,621 [    INFO] [16/56] sub-769367548/sub-769367548_ses-796420836_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:50,557 [    INFO] [17/56] sub-769367548/sub-769367548_ses-791248771_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:51,179 [    INFO] [18/56] sub-769367548/sub-769367548_ses-794035587_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:58:51,518 [    INFO] [19/56] sub-769367548/sub-769367548_ses-792449512_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:52,104 [    INFO] [20/56] sub-769367548/sub-769367548_ses-794688639_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:52,285 [    INFO] [21/56] sub-699502603/sub-699502603_ses-723736689_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:58:52,813 [    INFO] [22/56] sub-763958536/sub-763958536_ses-792632685_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:53,022 [    INFO] [23/56] sub-763958536/sub-763958536_ses-794278695_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:53,326 [    INFO] [24/56] sub-699590236/sub-699590236_ses-722975630_behavior+ophys.nwb: 5 issues
+2026-12-12 18:58:56,095 [    INFO] [25/56] sub-763958536/sub-763958536_ses-790353900_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:56,213 [    INFO] [26/56] sub-763958536/sub-763958536_ses-789112476_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:56,849 [    INFO] [27/56] sub-763958536/sub-763958536_ses-790020860_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:56,914 [    INFO] [28/56] sub-763958536/sub-763958536_ses-790920747_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:58,010 [    INFO] [29/56] sub-763958536/sub-763958536_ses-791324158_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:58,280 [    INFO] [30/56] sub-763958536/sub-763958536_ses-794944810_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:58,446 [    INFO] [31/56] sub-754469470/sub-754469470_ses-786137541_behavior+ophys.nwb: 4 issues
+2026-12-12 18:58:58,462 [    INFO] [32/56] sub-754469470/sub-754469470_ses-774337597_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:00,742 [    INFO] [33/56] sub-746926904/sub-746926904_ses-765556204_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:01,684 [    INFO] [34/56] sub-754469470/sub-754469470_ses-785467612_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:01,939 [    INFO] [35/56] sub-745634050/sub-745634050_ses-766651427_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:02,523 [    INFO] [36/56] sub-745634050/sub-745634050_ses-765930355_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:03,034 [    INFO] [37/56] sub-710318403/sub-710318403_ses-729486130_behavior+ophys.nwb: 6 issues
+2026-12-12 18:59:03,545 [    INFO] [38/56] sub-710318403/sub-710318403_ses-728913582_behavior+ophys.nwb: 6 issues
+2026-12-12 18:59:03,828 [    INFO] [39/56] sub-710318403/sub-710318403_ses-730569133_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:03,980 [    INFO] [40/56] sub-759679908/sub-759679908_ses-795894618_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:05,397 [    INFO] [41/56] sub-759679908/sub-759679908_ses-794982853_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:06,013 [    INFO] [42/56] sub-661968859/sub-661968859_ses-684856233_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:06,781 [    INFO] [43/56] sub-765991985/sub-765991985_ses-794562341_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:07,888 [    INFO] [44/56] sub-746910369/sub-746910369_ses-773939791_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:08,356 [    INFO] [45/56] sub-746910369/sub-746910369_ses-773079681_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:08,884 [    INFO] [46/56] sub-772622312/sub-772622312_ses-803007090_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:09,157 [    INFO] [47/56] sub-772622312/sub-772622312_ses-804893755_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:09,294 [    INFO] [48/56] sub-772622312/sub-772622312_ses-800164268_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:10,314 [    INFO] [49/56] sub-753847689/sub-753847689_ses-784120603_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:11,178 [    INFO] [50/56] sub-772622312/sub-772622312_ses-806758614_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:12,047 [    INFO] [51/56] sub-753847689/sub-753847689_ses-780001940_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:12,723 [    INFO] [52/56] sub-753847689/sub-753847689_ses-783216732_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:12,892 [    INFO] [53/56] sub-753847689/sub-753847689_ses-781285354_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:13,931 [    INFO] [54/56] sub-673580710/sub-673580710_ses-694681096_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:14,322 [    INFO] [55/56] sub-673580710/sub-673580710_ses-693508136_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:14,820 [    INFO] [56/56] sub-673580710/sub-673580710_ses-697449744_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:16,051 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 292
+By severity:
+  ERROR: 68
+  WARNING: 168
+  INFO: 56
+By validator:
+  nwbinspector: 236
+  dandi: 56
+By standard:
+  N/A: 236
+  DANDI-LAYOUT: 56
+2026-12-12 18:59:16,051 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.58.26Z-3917.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-12 18:59:16,683 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.59.16Z-17713.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000050/000050/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000050/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-12T18:59:23+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000050 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000050 --output ./derivatives bash './code/run.sh' '.' '000050' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000050/draft/dandiset.yaml?versionId=Mbi3Y3qYY0ve.D5LsPpQTtK_Pbz7hilr'
+Log files location: ./logs/duct_
+Wall Clock Time: 62.150 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.5 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 96.4 GB
+Memory Peak Percentage: 12.20%
+Memory Average Percentage: 8.49%
+CPU Peak Usage: 467.50%
+Average CPU Usage: 187.16%
+
