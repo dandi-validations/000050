@@ -1,0 +1,107 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:29:24,977 [    INFO] Validating 56 files
+2026-12-22 14:29:36,567 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:36,637 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:36,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:37,592 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:37,597 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:37,713 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:37,725 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:37,874 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:38,870 [    INFO] [1/56] sub-710318403/sub-710318403_ses-729486130_behavior+ophys.nwb: 6 issues
+2026-12-22 14:29:38,885 [    INFO] [2/56] sub-710318403/sub-710318403_ses-730569133_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:39,183 [    INFO] [3/56] sub-710318403/sub-710318403_ses-728913582_behavior+ophys.nwb: 6 issues
+2026-12-22 14:29:39,870 [    INFO] [4/56] sub-759496697/sub-759496697_ses-793051644_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:39,997 [    INFO] [5/56] sub-759496697/sub-759496697_ses-790005301_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:39,997 [    INFO] [6/56] sub-759496697/sub-759496697_ses-790916097_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:40,097 [    INFO] [7/56] sub-759496697/sub-759496697_ses-790391521_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:40,174 [    INFO] [8/56] sub-759496697/sub-759496697_ses-789095523_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:44,139 [    INFO] [9/56] sub-699502603/sub-699502603_ses-723736689_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:44,299 [    INFO] [10/56] sub-753852001/sub-753852001_ses-776914650_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:44,508 [    INFO] [11/56] sub-753852001/sub-753852001_ses-775627034_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:45,033 [    INFO] [12/56] sub-673580710/sub-673580710_ses-697449744_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:45,166 [    INFO] [13/56] sub-673580710/sub-673580710_ses-693508136_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:45,407 [    INFO] [14/56] sub-673580710/sub-673580710_ses-694681096_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:45,690 [    INFO] [15/56] sub-699590236/sub-699590236_ses-722975630_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:46,057 [    INFO] [16/56] sub-772622312/sub-772622312_ses-800164268_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:49,752 [    INFO] [17/56] sub-772622312/sub-772622312_ses-806758614_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:49,883 [    INFO] [18/56] sub-772622312/sub-772622312_ses-803007090_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:50,081 [    INFO] [19/56] sub-661968859/sub-661968859_ses-684856233_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:50,121 [    INFO] [20/56] sub-745634050/sub-745634050_ses-765930355_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:50,144 [    INFO] [21/56] sub-772622312/sub-772622312_ses-804893755_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:50,602 [    INFO] [22/56] sub-759679908/sub-759679908_ses-794982853_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:50,861 [    INFO] [23/56] sub-745634050/sub-745634050_ses-766651427_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:51,610 [    INFO] [24/56] sub-759679908/sub-759679908_ses-795894618_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-22 14:29:54,468 [    INFO] [25/56] sub-763958536/sub-763958536_ses-790353900_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:55,082 [    INFO] [26/56] sub-763958536/sub-763958536_ses-790020860_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:55,084 [    INFO] [27/56] sub-675861517/sub-675861517_ses-698363196_behavior+ophys.nwb: 5 issues
+2026-12-22 14:29:56,049 [    INFO] [28/56] sub-763958536/sub-763958536_ses-794278695_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:56,125 [    INFO] [29/56] sub-763958536/sub-763958536_ses-789112476_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:56,684 [    INFO] [30/56] sub-763958536/sub-763958536_ses-790920747_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:56,941 [    INFO] [31/56] sub-763958536/sub-763958536_ses-794944810_behavior+ophys.nwb: 4 issues
+2026-12-22 14:29:57,494 [    INFO] [32/56] sub-763958536/sub-763958536_ses-792632685_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:00,264 [    INFO] [33/56] sub-754469470/sub-754469470_ses-774337597_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:00,391 [    INFO] [34/56] sub-763958536/sub-763958536_ses-791324158_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:00,780 [    INFO] [35/56] sub-754469470/sub-754469470_ses-786137541_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:00,898 [    INFO] [36/56] sub-746926904/sub-746926904_ses-765556204_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:01,504 [    INFO] [37/56] sub-754469470/sub-754469470_ses-785467612_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:01,606 [    INFO] [38/56] sub-753847689/sub-753847689_ses-781285354_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:01,913 [    INFO] [39/56] sub-753847689/sub-753847689_ses-784120603_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:02,359 [    INFO] [40/56] sub-753847689/sub-753847689_ses-780001940_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:04,531 [    INFO] [41/56] sub-753847689/sub-753847689_ses-783216732_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:06,252 [    INFO] [42/56] sub-769367548/sub-769367548_ses-800143207_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:06,918 [    INFO] [43/56] sub-769367548/sub-769367548_ses-796420836_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:06,952 [    INFO] [44/56] sub-769367548/sub-769367548_ses-799627315_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:07,158 [    INFO] [45/56] sub-769367548/sub-769367548_ses-791248771_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:07,981 [    INFO] [46/56] sub-769367548/sub-769367548_ses-794688639_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:08,071 [    INFO] [47/56] sub-769367548/sub-769367548_ses-792879437_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:08,155 [    INFO] [48/56] sub-769367548/sub-769367548_ses-802401658_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:09,471 [    INFO] [49/56] sub-769367548/sub-769367548_ses-792449512_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:11,833 [    INFO] [50/56] sub-769367548/sub-769367548_ses-794035587_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:12,434 [    INFO] [51/56] sub-769367548/sub-769367548_ses-798747988_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:12,914 [    INFO] [52/56] sub-769367548/sub-769367548_ses-795399267_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:12,952 [    INFO] [53/56] sub-769367548/sub-769367548_ses-791733321_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:13,255 [    INFO] [54/56] sub-746910369/sub-746910369_ses-773939791_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:13,701 [    INFO] [55/56] sub-765991985/sub-765991985_ses-794562341_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:13,871 [    INFO] [56/56] sub-746910369/sub-746910369_ses-773079681_behavior+ophys.nwb: 4 issues
+2026-12-22 14:30:14,864 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 292
+By severity:
+  ERROR: 68
+  WARNING: 168
+  INFO: 56
+By validator:
+  nwbinspector: 236
+  dandi: 56
+By standard:
+  N/A: 236
+  DANDI-LAYOUT: 56
+2026-12-22 14:30:14,864 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.29.22Z-3781.log
+2026-12-22 14:30:15,480 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.30.15Z-17583.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
